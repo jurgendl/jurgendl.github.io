@@ -6,7 +6,8 @@
     "mountain",
     "plains",
     "mistlands",
-    "ashlands"
+    "ashlands",
+    "-"
   ],
   "resourceTiers": [
     [
@@ -24,6 +25,7 @@
       "perch"
     ],
     [
+      "bear meat",
       "blueberries",
       "carrot",
       "yellow mushroom",
@@ -81,6 +83,17 @@
       "volture meat",
       "asksvin tail",
       "bonemaw meat"
+    ],
+    [
+      "moose meat",
+      "lingonberries",
+      "poteitr",
+      "kale",
+      "oats",
+      "oat flour",
+      "oat milk",
+      "seal blubber",
+      "ice"
     ]
   ],
   "food": {
@@ -101,7 +114,7 @@
     "honey": {
       "name": "honey",
       "tier": 1,
-      "starred": true,
+      "starred": false,
       "hp": 8,
       "stamina": 35,
       "eitr": 0,
@@ -128,16 +141,16 @@
     },
     "cooked boar meat": {
       "name": "cooked boar meat",
-      "tier": 1,
-      "starred": true,
-      "hp": 30,
-      "stamina": 10,
+      "tier": 2,
+      "starred": false,
+      "hp": 40,
+      "stamina": 30,
       "eitr": 0,
       "type": "red",
       "hpPerSecond": 2,
       "durationInMinutes": 20,
       "resources": {
-        "boar meat": 1
+        "bear meat": 1
       }
     },
     "cooked deer meat": {
@@ -157,7 +170,7 @@
     "boar jerky": {
       "name": "boar jerky",
       "tier": 1,
-      "starred": true,
+      "starred": false,
       "hp": 23,
       "stamina": 23,
       "eitr": 0,
@@ -197,22 +210,6 @@
         "mushroom": 1
       }
     },
-    "whole roasted meadow boar": {
-      "name": "whole roasted meadow boar",
-      "tier": 1,
-      "starred": true,
-      "hp": 35,
-      "stamina": 35,
-      "eitr": 0,
-      "type": "feast",
-      "hpPerSecond": 2,
-      "durationInMinutes": 50,
-      "resources": {
-        "deer meat": 0.7,
-        "dandelion": 0.4,
-        "woodland herb blend": 0.1
-      }
-    },
     "blueberries": {
       "name": "blueberries",
       "tier": 2,
@@ -244,7 +241,7 @@
     "carrot soup": {
       "name": "carrot soup",
       "tier": 2,
-      "starred": true,
+      "starred": false,
       "hp": 15,
       "stamina": 45,
       "eitr": 0,
@@ -259,7 +256,7 @@
     "queens jam": {
       "name": "queens jam",
       "tier": 2,
-      "starred": true,
+      "starred": false,
       "hp": 14,
       "stamina": 40,
       "eitr": 0,
@@ -274,7 +271,7 @@
     "deer stew": {
       "name": "deer stew",
       "tier": 2,
-      "starred": true,
+      "starred": false,
       "hp": 45,
       "stamina": 15,
       "eitr": 0,
@@ -290,7 +287,7 @@
     "minced meat sauce": {
       "name": "minced meat sauce",
       "tier": 2,
-      "starred": true,
+      "starred": false,
       "hp": 40,
       "stamina": 13,
       "eitr": 0,
@@ -301,6 +298,22 @@
         "neck tail": 1,
         "boar meat": 1,
         "carrot": 1
+      }
+    },
+    "pulled bear": {
+      "name": "pulled bear",
+      "tier": 2,
+      "starred": false,
+      "hp": 37,
+      "stamina": 16,
+      "eitr": 0,
+      "type": "red",
+      "hpPerSecond": 3,
+      "durationInMinutes": 30,
+      "resources": {
+        "bear meat": 1,
+        "blueberries": 1,
+        "carrot": 2
       }
     },
     "minor healing": {
@@ -360,8 +373,8 @@
     },
     "black forest buffet platter": {
       "name": "black forest buffet platter",
-      "tier": 2,
-      "starred": true,
+      "tier": 3,
+      "starred": false,
       "hp": 35,
       "stamina": 35,
       "eitr": 0,
@@ -380,7 +393,7 @@
     "turnip stew": {
       "name": "turnip stew",
       "tier": 3,
-      "starred": true,
+      "starred": false,
       "hp": 18,
       "stamina": 55,
       "eitr": 0,
@@ -425,7 +438,7 @@
     "sausages": {
       "name": "sausages",
       "tier": 3,
-      "starred": true,
+      "starred": false,
       "hp": 55,
       "stamina": 18,
       "eitr": 0,
@@ -482,6 +495,22 @@
         "honey": 2,
         "mushroom": 1,
         "serpent meat": 1
+      }
+    },
+    "whole roasted meadow boar": {
+      "name": "whole roasted meadow boar",
+      "tier": 3,
+      "starred": false,
+      "hp": 35,
+      "stamina": 35,
+      "eitr": 0,
+      "type": "feast",
+      "hpPerSecond": 2,
+      "durationInMinutes": 50,
+      "resources": {
+        "deer meat": 0.7,
+        "dandelion": 0.4,
+        "woodland herb blend": 0.1
       }
     },
     "frost resistance": {
@@ -567,7 +596,7 @@
     "swamp dweller's delight": {
       "name": "swamp dweller's delight",
       "tier": 3,
-      "starred": true,
+      "starred": false,
       "hp": 35,
       "stamina": 35,
       "eitr": 0,
@@ -617,7 +646,7 @@
     "onion soup": {
       "name": "onion soup",
       "tier": 4,
-      "starred": true,
+      "starred": false,
       "hp": 20,
       "stamina": 60,
       "eitr": 0,
@@ -660,7 +689,7 @@
     "wolf skewer": {
       "name": "wolf skewer",
       "tier": 4,
-      "starred": true,
+      "starred": false,
       "hp": 65,
       "stamina": 21,
       "eitr": 0,
@@ -704,7 +733,7 @@
     "hearty mountain logger's stew": {
       "name": "hearty mountain logger's stew",
       "tier": 4,
-      "starred": true,
+      "starred": false,
       "hp": 45,
       "stamina": 45,
       "eitr": 0,
@@ -750,7 +779,7 @@
     "fish wraps": {
       "name": "fish wraps",
       "tier": 5,
-      "starred": true,
+      "starred": false,
       "hp": 70,
       "stamina": 23,
       "eitr": 0,
@@ -765,7 +794,7 @@
     "lox meat pie": {
       "name": "lox meat pie",
       "tier": 5,
-      "starred": true,
+      "starred": false,
       "hp": 75,
       "stamina": 24,
       "eitr": 0,
@@ -797,7 +826,7 @@
     "bread": {
       "name": "bread",
       "tier": 5,
-      "starred": true,
+      "starred": false,
       "hp": 23,
       "stamina": 70,
       "eitr": 0,
@@ -849,7 +878,7 @@
     "plains pie picnic": {
       "name": "plains pie picnic",
       "tier": 5,
-      "starred": true,
+      "starred": false,
       "hp": 55,
       "stamina": 55,
       "eitr": 0,
@@ -964,7 +993,7 @@
     "meat platter": {
       "name": "meat platter",
       "tier": 6,
-      "starred": true,
+      "starred": false,
       "hp": 80,
       "stamina": 26,
       "eitr": 0,
@@ -980,7 +1009,7 @@
     "honey glazed chicken": {
       "name": "honey glazed chicken",
       "tier": 6,
-      "starred": true,
+      "starred": false,
       "hp": 80,
       "stamina": 26,
       "eitr": 0,
@@ -996,7 +1025,7 @@
     "misthare supreme": {
       "name": "misthare supreme",
       "tier": 6,
-      "starred": true,
+      "starred": false,
       "hp": 85,
       "stamina": 28,
       "eitr": 0,
@@ -1012,7 +1041,7 @@
     "salad": {
       "name": "salad",
       "tier": 6,
-      "starred": true,
+      "starred": false,
       "hp": 26,
       "stamina": 80,
       "eitr": 0,
@@ -1028,7 +1057,7 @@
     "mushroom omelette": {
       "name": "mushroom omelette",
       "tier": 6,
-      "starred": true,
+      "starred": false,
       "hp": 28,
       "stamina": 85,
       "eitr": 0,
@@ -1058,7 +1087,7 @@
     "stuffed mushroom": {
       "name": "stuffed mushroom",
       "tier": 6,
-      "starred": true,
+      "starred": false,
       "hp": 25,
       "stamina": 12,
       "eitr": 75,
@@ -1090,7 +1119,7 @@
     "seeker aspic": {
       "name": "seeker aspic",
       "tier": 6,
-      "starred": true,
+      "starred": false,
       "hp": 28,
       "stamina": 14,
       "eitr": 85,
@@ -1159,7 +1188,7 @@
     "mushrooms galore à la mistlands": {
       "name": "mushrooms galore à la mistlands",
       "tier": 6,
-      "starred": true,
+      "starred": false,
       "hp": 65,
       "stamina": 65,
       "eitr": 35,
@@ -1410,7 +1439,7 @@
     "ashlands gourmet bowl": {
       "name": "ashlands gourmet bowl",
       "tier": 7,
-      "starred": true,
+      "starred": false,
       "hp": 75,
       "stamina": 75,
       "eitr": 38,
@@ -1424,6 +1453,153 @@
         "fiddlehead": 0.6,
         "vineberry cluster": 0.5,
         "asksvin tail": 0.3
+      }
+    },
+    "meatballs and poteitr": {
+      "name": "meatballs and poteitr",
+      "tier": 8,
+      "starred": false,
+      "hp": 35,
+      "stamina": 18,
+      "eitr": 105,
+      "type": "blue",
+      "hpPerSecond": 5,
+      "durationInMinutes": 25,
+      "resources": {
+        "moose meat": 1,
+        "lingonberries": 2,
+        "poteitr": 2
+      }
+    },
+    "meat in bread": {
+      "name": "meat in bread",
+      "tier": 8,
+      "starred": false,
+      "hp": 110,
+      "stamina": 37,
+      "eitr": 0,
+      "type": "red",
+      "hpPerSecond": 7,
+      "durationInMinutes": 30,
+      "resources": {
+        "moose meat": 1,
+        "lingonberries": 2,
+        "kale": 2,
+        "oat flour": 1
+      }
+    },
+    "oatmeal": {
+      "name": "oatmeal",
+      "tier": 8,
+      "starred": false,
+      "hp": 39,
+      "stamina": 115,
+      "eitr": 85,
+      "type": "blue",
+      "hpPerSecond": 5,
+      "durationInMinutes": 30,
+      "resources": {
+        "lingonberries": 2,
+        "oats": 2,
+        "oat milk": 1
+      }
+    },
+    "pancakes": {
+      "name": "pancakes",
+      "tier": 8,
+      "starred": false,
+      "hp": 39,
+      "stamina": 115,
+      "eitr": 0,
+      "type": "yellow",
+      "hpPerSecond": 5,
+      "durationInMinutes": 30,
+      "resources": {
+        "blueberries": 2,
+        "egg": 2,
+        "oat flour": 2,
+        "oat milk": 1
+      }
+    },
+    "seal meat soup": {
+      "name": "seal meat soup",
+      "tier": 8,
+      "starred": false,
+      "hp": 110,
+      "stamina": 37,
+      "eitr": 0,
+      "type": "red",
+      "hpPerSecond": 7,
+      "durationInMinutes": 30,
+      "resources": {
+        "kale": 2,
+        "seal blubber": 2,
+        "ice": 2
+      }
+    },
+    "smoked fish": {
+      "name": "smoked fish",
+      "tier": 8,
+      "starred": false,
+      "hp": 30,
+      "stamina": 16,
+      "eitr": 95,
+      "type": "blue",
+      "hpPerSecond": 5,
+      "durationInMinutes": 25,
+      "resources": {
+        "fish": 1,
+        "poteitr": 1,
+        "kale": 1
+      }
+    },
+    "smoked moose meat": {
+      "name": "smoked moose meat",
+      "tier": 8,
+      "starred": false,
+      "hp": 105,
+      "stamina": 35,
+      "eitr": 0,
+      "type": "red",
+      "hpPerSecond": 7,
+      "durationInMinutes": 25,
+      "resources": {
+        "moose meat": 1,
+        "kale": 2
+      }
+    },
+    "baked poteitr": {
+      "name": "baked poteitr",
+      "tier": 8,
+      "starred": false,
+      "hp": 34,
+      "stamina": 17,
+      "eitr": 100,
+      "type": "blue",
+      "hpPerSecond": 5,
+      "durationInMinutes": 25,
+      "resources": {
+        "poteitr": 1,
+        "kale": 2,
+        "oat flour": 2,
+        "seal blubber": 1
+      }
+    },
+    "oven pancake": {
+      "name": "oven pancake",
+      "tier": 8,
+      "starred": false,
+      "hp": 37,
+      "stamina": 18,
+      "eitr": 105,
+      "type": "blue",
+      "hpPerSecond": 5,
+      "durationInMinutes": 30,
+      "resources": {
+        "moose meat": 1,
+        "lingonberries": 2,
+        "poteitr": 2,
+        "oat flour": 2
       }
     }
   }

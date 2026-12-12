@@ -14,12 +14,20 @@
 	background-image: url("images/asksvin tail.png");
 }
 
+.tabulator-col[tabulator-field="baked poteitr"] .tabulator-col-title::before {
+	background-image: url("images/baked poteitr.png");
+}
+
 .tabulator-col[tabulator-field="barley wine"] .tabulator-col-title::before {
 	background-image: url("images/barley wine.png");
 }
 
 .tabulator-col[tabulator-field="barley"] .tabulator-col-title::before {
 	background-image: url("images/barley.png");
+}
+
+.tabulator-col[tabulator-field="bear meat"] .tabulator-col-title::before {
+	background-image: url("images/bear meat.png");
 }
 
 .tabulator-col[tabulator-field="berserkir mead"] .tabulator-col-title::before {
@@ -88,6 +96,10 @@
 
 .tabulator-col[tabulator-field="cooked asksvin tail"] .tabulator-col-title::before {
 	background-image: url("images/cooked asksvin tail.png");
+}
+
+.tabulator-col[tabulator-field="cooked bear meat"] .tabulator-col-title::before {
+	background-image: url("images/cooked bear meat.png");
 }
 
 .tabulator-col[tabulator-field="cooked boar meat"] .tabulator-col-title::before {
@@ -254,6 +266,10 @@
 	background-image: url("images/jotun puffs.png");
 }
 
+.tabulator-col[tabulator-field="kale"] .tabulator-col-title::before {
+	background-image: url("images/kale.png");
+}
+
 .tabulator-col[tabulator-field="lightfoot mead"] .tabulator-col-title::before {
 	background-image: url("images/lightfoot mead.png");
 }
@@ -290,8 +306,16 @@
 	background-image: url("images/mashed meat.png");
 }
 
+.tabulator-col[tabulator-field="meat in bread"] .tabulator-col-title::before {
+	background-image: url("images/meat in bread.png");
+}
+
 .tabulator-col[tabulator-field="meat platter"] .tabulator-col-title::before {
 	background-image: url("images/meat platter.png");
+}
+
+.tabulator-col[tabulator-field="meatballs and poteitr"] .tabulator-col-title::before {
+	background-image: url("images/meatballs and poteitr.png");
 }
 
 .tabulator-col[tabulator-field="medium healing"] .tabulator-col-title::before {
@@ -346,6 +370,10 @@
 	background-image: url("images/neck tail.png");
 }
 
+.tabulator-col[tabulator-field="oats"] .tabulator-col-title::before {
+	background-image: url("images/oats.png");
+}
+
 .tabulator-col[tabulator-field="onion soup"] .tabulator-col-title::before {
 	background-image: url("images/onion soup.png");
 }
@@ -356,6 +384,10 @@
 
 .tabulator-col[tabulator-field="ooze"] .tabulator-col-title::before {
 	background-image: url("images/ooze.png");
+}
+
+.tabulator-col[tabulator-field="pancakes"] .tabulator-col-title::before {
+	background-image: url("images/pancakes.png");
 }
 
 .tabulator-col[tabulator-field="perch"] .tabulator-col-title::before {
@@ -374,8 +406,16 @@
 	background-image: url("images/poison resistance.png");
 }
 
+.tabulator-col[tabulator-field="poteitr"] .tabulator-col-title::before {
+	background-image: url("images/poteitr.png");
+}
+
 .tabulator-col[tabulator-field="powdered dragon eggshells"] .tabulator-col-title::before {
 	background-image: url("images/powdered dragon eggshells.png");
+}
+
+.tabulator-col[tabulator-field="pulled bear"] .tabulator-col-title::before {
+	background-image: url("images/pulled bear.png");
 }
 
 .tabulator-col[tabulator-field="pungent pebbles"] .tabulator-col-title::before {
@@ -426,6 +466,10 @@
 	background-image: url("images/seafarer's herbs.png");
 }
 
+.tabulator-col[tabulator-field="seal meat soup"] .tabulator-col-title::before {
+	background-image: url("images/seal meat soup.png");
+}
+
 .tabulator-col[tabulator-field="seeker aspic"] .tabulator-col-title::before {
 	background-image: url("images/seeker aspic.png");
 }
@@ -448,6 +492,14 @@
 
 .tabulator-col[tabulator-field="smoke puff"] .tabulator-col-title::before {
 	background-image: url("images/smoke puff.png");
+}
+
+.tabulator-col[tabulator-field="smoked fish"] .tabulator-col-title::before {
+	background-image: url("images/smoked fish.png");
+}
+
+.tabulator-col[tabulator-field="smoked moose meat"] .tabulator-col-title::before {
+	background-image: url("images/smoked moose meat.png");
 }
 
 .tabulator-col[tabulator-field="sparkling shroomshake"] .tabulator-col-title::before {
