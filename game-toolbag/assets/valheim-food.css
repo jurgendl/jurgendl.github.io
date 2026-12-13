@@ -30,8 +30,8 @@
 	background-image: url("images/bear meat.png");
 }
 
-.tabulator-col[tabulator-field="berserkir mead"] .tabulator-col-title::before {
-	background-image: url("images/berserkir mead.png");
+.tabulator-col[tabulator-field="berserkir"] .tabulator-col-title::before {
+	background-image: url("images/berserkir.png");
 }
 
 .tabulator-col[tabulator-field="black forest buffet platter"] .tabulator-col-title::before {
@@ -202,6 +202,10 @@
 	background-image: url("images/fiery svinstew.png");
 }
 
+.tabulator-col[tabulator-field="fire resistance barley wine"] .tabulator-col-title::before {
+	background-image: url("images/fire resistance barley wine.png");
+}
+
 .tabulator-col[tabulator-field="fish and bread"] .tabulator-col-title::before {
 	background-image: url("images/fish and bread.png");
 }
@@ -278,8 +282,16 @@
 	background-image: url("images/kale.png");
 }
 
-.tabulator-col[tabulator-field="lightfoot mead"] .tabulator-col-title::before {
-	background-image: url("images/lightfoot mead.png");
+.tabulator-col[tabulator-field="lightfoot"] .tabulator-col-title::before {
+	background-image: url("images/lightfoot.png");
+}
+
+.tabulator-col[tabulator-field="lingering eitr"] .tabulator-col-title::before {
+	background-image: url("images/lingering eitr.png");
+}
+
+.tabulator-col[tabulator-field="lingering healing"] .tabulator-col-title::before {
+	background-image: url("images/lingering healing.png");
 }
 
 .tabulator-col[tabulator-field="lingering stamina"] .tabulator-col-title::before {
@@ -568,6 +580,10 @@
 
 .tabulator-col[tabulator-field="tonic of ratatosk"] .tabulator-col-title::before {
 	background-image: url("images/tonic of ratatosk.png");
+}
+
+.tabulator-col[tabulator-field="troll endurance"] .tabulator-col-title::before {
+	background-image: url("images/troll endurance.png");
 }
 
 .tabulator-col[tabulator-field="trollfish"] .tabulator-col-title::before {

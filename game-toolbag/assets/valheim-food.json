@@ -498,80 +498,6 @@
         "woodland herb blend": 0.1
       }
     },
-    "frost resistance": {
-      "name": "frost resistance",
-      "tier": 3,
-      "starred": false,
-      "type": "mead",
-      "durationInMinutes": 10,
-      "resources": {
-        "honey": 10,
-        "greydwarf eye": 1,
-        "thistle": 5,
-        "bloodbag": 2
-      }
-    },
-    "medium healing": {
-      "name": "medium healing",
-      "tier": 3,
-      "starred": false,
-      "type": "mead",
-      "durationInMinutes": 0.17,
-      "resources": {
-        "raspberries": 10,
-        "honey": 10,
-        "dandelion": 1,
-        "bloodbag": 4
-      }
-    },
-    "berserkir mead": {
-      "name": "berserkir mead",
-      "tier": 3,
-      "starred": false,
-      "type": "mead",
-      "durationInMinutes": 0.33,
-      "resources": {
-        "mushroom": 3.33,
-        "yellow mushroom": 3.3,
-        "toadstool": 0.33
-      }
-    },
-    "tonic of ratatosk": {
-      "name": "tonic of ratatosk",
-      "tier": 3,
-      "starred": false,
-      "type": "mead",
-      "durationInMinutes": 10,
-      "resources": {
-        "honey": 1.66,
-        "blueberries": 1.66,
-        "cured squirrel hamstring": 0.16
-      }
-    },
-    "draught of vananidir": {
-      "name": "draught of vananidir",
-      "tier": 3,
-      "starred": false,
-      "type": "mead",
-      "durationInMinutes": 5,
-      "resources": {
-        "dandelion": 1.66,
-        "perch": 0.33,
-        "fresh seaweed": 0.16
-      }
-    },
-    "mead of troll endurance": {
-      "name": "mead of troll endurance",
-      "tier": 3,
-      "starred": false,
-      "type": "mead",
-      "durationInMinutes": 5,
-      "resources": {
-        "honey": 1.66,
-        "trollfish": 0.33,
-        "powdered dragon eggshells": 0.16
-      }
-    },
     "swamp dweller's delight": {
       "name": "swamp dweller's delight",
       "tier": 3,
@@ -604,6 +530,80 @@
         "thistle": 0.4,
         "serpent meat": 0.2,
         "seafarer's herbs": 0.1
+      }
+    },
+    "frost resistance": {
+      "name": "frost resistance",
+      "tier": 3,
+      "starred": false,
+      "type": "mead",
+      "durationInMinutes": 10,
+      "resources": {
+        "honey": 10,
+        "greydwarf eye": 1,
+        "thistle": 5,
+        "bloodbag": 2
+      }
+    },
+    "medium healing": {
+      "name": "medium healing",
+      "tier": 3,
+      "starred": false,
+      "type": "mead",
+      "durationInMinutes": 0.17,
+      "resources": {
+        "raspberries": 10,
+        "honey": 10,
+        "dandelion": 1,
+        "bloodbag": 4
+      }
+    },
+    "berserkir": {
+      "name": "berserkir",
+      "tier": 3,
+      "starred": false,
+      "type": "mead",
+      "durationInMinutes": 0.333,
+      "resources": {
+        "mushroom": 10,
+        "yellow mushroom": 10,
+        "toadstool": 1
+      }
+    },
+    "tonic of ratatosk": {
+      "name": "tonic of ratatosk",
+      "tier": 3,
+      "starred": false,
+      "type": "mead",
+      "durationInMinutes": 10,
+      "resources": {
+        "honey": 1.66,
+        "blueberries": 1.66,
+        "cured squirrel hamstring": 0.16
+      }
+    },
+    "draught of vananidir": {
+      "name": "draught of vananidir",
+      "tier": 3,
+      "starred": false,
+      "type": "mead",
+      "durationInMinutes": 5,
+      "resources": {
+        "dandelion": 1.66,
+        "perch": 0.33,
+        "fresh seaweed": 0.16
+      }
+    },
+    "troll endurance": {
+      "name": "troll endurance",
+      "tier": 3,
+      "starred": false,
+      "type": "mead",
+      "durationInMinutes": 5,
+      "resources": {
+        "honey": 1.66,
+        "trollfish": 0.33,
+        "powdered dragon eggshells": 0.16
       }
     },
     "onion": {
@@ -688,18 +688,6 @@
         "freeze gland": 1
       }
     },
-    "brew of animal whispers": {
-      "name": "brew of animal whispers",
-      "tier": 4,
-      "starred": false,
-      "type": "mead",
-      "durationInMinutes": 10,
-      "resources": {
-        "carrot": 1.66,
-        "pungent pebbles": 0.16,
-        "onion": 0.83
-      }
-    },
     "hearty mountain logger's stew": {
       "name": "hearty mountain logger's stew",
       "tier": 4,
@@ -715,6 +703,18 @@
         "mountain peak pepper": 0.1,
         "onion": 1.4,
         "wolf meat": 0.2
+      }
+    },
+    "brew of animal whispers": {
+      "name": "brew of animal whispers",
+      "tier": 4,
+      "starred": false,
+      "type": "mead",
+      "durationInMinutes": 10,
+      "resources": {
+        "carrot": 1.66,
+        "pungent pebbles": 0.16,
+        "onion": 0.83
       }
     },
     "cloudberries": {
@@ -800,6 +800,22 @@
         "barley": 5
       }
     },
+    "plains pie picnic": {
+      "name": "plains pie picnic",
+      "tier": 5,
+      "starred": false,
+      "hp": 55,
+      "stamina": 55,
+      "type": "feast",
+      "hpPerSecond": 4,
+      "durationInMinutes": 50,
+      "resources": {
+        "grasslands herbalist harvest": 0.1,
+        "cloudberries": 0.9,
+        "lox meat": 0.4,
+        "barley": 2.3
+      }
+    },
     "barley wine": {
       "name": "barley wine",
       "tier": 5,
@@ -833,22 +849,6 @@
         "fragrant bundle": 0.16,
         "cloudberries": 1.66,
         "grouper": 0.5
-      }
-    },
-    "plains pie picnic": {
-      "name": "plains pie picnic",
-      "tier": 5,
-      "starred": false,
-      "hp": 55,
-      "stamina": 55,
-      "type": "feast",
-      "hpPerSecond": 4,
-      "durationInMinutes": 50,
-      "resources": {
-        "grasslands herbalist harvest": 0.1,
-        "cloudberries": 0.9,
-        "lox meat": 0.4,
-        "barley": 2.3
       }
     },
     "cooked egg": {
@@ -1079,6 +1079,27 @@
         "royal jelly": 1
       }
     },
+    "mushrooms galore à la mistlands": {
+      "name": "mushrooms galore à la mistlands",
+      "tier": 6,
+      "starred": false,
+      "hp": 65,
+      "stamina": 65,
+      "eitr": 35,
+      "type": "blue",
+      "hpPerSecond": 5,
+      "durationInMinutes": 50,
+      "resources": {
+        "carrot": 0.2,
+        "herbs of the hidden hills": 0.1,
+        "barley": 0.3,
+        "jotun puffs": 0.3,
+        "seeker meat": 0.3,
+        "hare meat": 0.1,
+        "sap": 0.4,
+        "royal jelly": 0.2
+      }
+    },
     "lingering stamina": {
       "name": "lingering stamina",
       "tier": 6,
@@ -1116,8 +1137,8 @@
         "sap": 5
       }
     },
-    "lightfoot mead": {
-      "name": "lightfoot mead",
+    "lightfoot": {
+      "name": "lightfoot",
       "tier": 6,
       "starred": false,
       "type": "mead",
@@ -1126,27 +1147,6 @@
         "feathers": 0.83,
         "magecap": 0.83,
         "scale hide": 0.33
-      }
-    },
-    "mushrooms galore à la mistlands": {
-      "name": "mushrooms galore à la mistlands",
-      "tier": 6,
-      "starred": false,
-      "hp": 65,
-      "stamina": 65,
-      "eitr": 35,
-      "type": "blue",
-      "hpPerSecond": 5,
-      "durationInMinutes": 50,
-      "resources": {
-        "carrot": 0.2,
-        "herbs of the hidden hills": 0.1,
-        "barley": 0.3,
-        "jotun puffs": 0.3,
-        "seeker meat": 0.3,
-        "hare meat": 0.1,
-        "sap": 0.4,
-        "royal jelly": 0.2
       }
     },
     "fiddlehead": {
@@ -1385,6 +1385,30 @@
         "fiddlehead": 0.6,
         "vineberry cluster": 0.5,
         "asksvin tail": 0.3
+      }
+    },
+    "lingering eitr": {
+      "name": "lingering eitr",
+      "tier": 7,
+      "starred": false,
+      "type": "mead",
+      "durationInMinutes": 5,
+      "resources": {
+        "magecap": 10,
+        "sap": 10,
+        "vineberry cluster": 10
+      }
+    },
+    "lingering healing": {
+      "name": "lingering healing",
+      "tier": 7,
+      "starred": false,
+      "type": "mead",
+      "durationInMinutes": 5,
+      "resources": {
+        "sap": 10,
+        "smoke puff": 10,
+        "vineberry cluster": 10
       }
     },
     "meatballs and poteitr": {
