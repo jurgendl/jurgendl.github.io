@@ -103,7 +103,6 @@
       "starred": false,
       "hp": 7,
       "stamina": 20,
-      "eitr": 0,
       "type": "yellow",
       "hpPerSecond": 1,
       "durationInMinutes": 10,
@@ -117,7 +116,6 @@
       "starred": false,
       "hp": 8,
       "stamina": 35,
-      "eitr": 0,
       "type": "yellow",
       "hpPerSecond": 1,
       "durationInMinutes": 15,
@@ -131,7 +129,6 @@
       "starred": false,
       "hp": 25,
       "stamina": 8,
-      "eitr": 0,
       "type": "red",
       "hpPerSecond": 2,
       "durationInMinutes": 20,
@@ -141,16 +138,15 @@
     },
     "cooked boar meat": {
       "name": "cooked boar meat",
-      "tier": 2,
+      "tier": 1,
       "starred": false,
-      "hp": 40,
-      "stamina": 30,
-      "eitr": 0,
+      "hp": 30,
+      "stamina": 10,
       "type": "red",
       "hpPerSecond": 2,
       "durationInMinutes": 20,
       "resources": {
-        "bear meat": 1
+        "boar meat": 1
       }
     },
     "cooked deer meat": {
@@ -159,7 +155,6 @@
       "starred": false,
       "hp": 35,
       "stamina": 12,
-      "eitr": 0,
       "type": "red",
       "hpPerSecond": 2,
       "durationInMinutes": 20,
@@ -173,7 +168,6 @@
       "starred": false,
       "hp": 23,
       "stamina": 23,
-      "eitr": 0,
       "type": "white",
       "hpPerSecond": 2,
       "durationInMinutes": 30,
@@ -188,7 +182,6 @@
       "starred": false,
       "hp": 45,
       "stamina": 15,
-      "eitr": 0,
       "type": "red",
       "hpPerSecond": 2,
       "durationInMinutes": 20,
@@ -202,7 +195,6 @@
       "starred": false,
       "hp": 15,
       "stamina": 15,
-      "eitr": 0,
       "type": "white",
       "hpPerSecond": 1,
       "durationInMinutes": 15,
@@ -216,7 +208,6 @@
       "starred": false,
       "hp": 8,
       "stamina": 25,
-      "eitr": 0,
       "type": "yellow",
       "hpPerSecond": 1,
       "durationInMinutes": 10,
@@ -230,7 +221,6 @@
       "starred": false,
       "hp": 10,
       "stamina": 32,
-      "eitr": 0,
       "type": "yellow",
       "hpPerSecond": 1,
       "durationInMinutes": 15,
@@ -244,7 +234,6 @@
       "starred": false,
       "hp": 15,
       "stamina": 45,
-      "eitr": 0,
       "type": "yellow",
       "hpPerSecond": 2,
       "durationInMinutes": 25,
@@ -259,7 +248,6 @@
       "starred": false,
       "hp": 14,
       "stamina": 40,
-      "eitr": 0,
       "type": "yellow",
       "hpPerSecond": 2,
       "durationInMinutes": 20,
@@ -274,7 +262,6 @@
       "starred": false,
       "hp": 45,
       "stamina": 15,
-      "eitr": 0,
       "type": "red",
       "hpPerSecond": 3,
       "durationInMinutes": 25,
@@ -290,7 +277,6 @@
       "starred": false,
       "hp": 40,
       "stamina": 13,
-      "eitr": 0,
       "type": "red",
       "hpPerSecond": 3,
       "durationInMinutes": 25,
@@ -300,13 +286,25 @@
         "carrot": 1
       }
     },
+    "cooked bear meat": {
+      "name": "cooked bear meat",
+      "tier": 2,
+      "starred": false,
+      "hp": 40,
+      "stamina": 30,
+      "type": "red",
+      "hpPerSecond": 2,
+      "durationInMinutes": 20,
+      "resources": {
+        "bear meat": 1
+      }
+    },
     "pulled bear": {
       "name": "pulled bear",
       "tier": 2,
       "starred": false,
       "hp": 37,
       "stamina": 16,
-      "eitr": 0,
       "type": "red",
       "hpPerSecond": 3,
       "durationInMinutes": 30,
@@ -320,7 +318,6 @@
       "name": "minor healing",
       "tier": 2,
       "starred": false,
-      "eitr": 0,
       "type": "mead",
       "hpPerSecond": 5,
       "durationInMinutes": 0.17,
@@ -335,7 +332,6 @@
       "name": "minor stamina",
       "tier": 2,
       "starred": false,
-      "eitr": 0,
       "type": "mead",
       "durationInMinutes": 0.03,
       "resources": {
@@ -348,7 +344,6 @@
       "name": "poison resistance",
       "tier": 2,
       "starred": false,
-      "eitr": 0,
       "type": "mead",
       "durationInMinutes": 10,
       "resources": {
@@ -362,7 +357,6 @@
       "name": "tasty",
       "tier": 2,
       "starred": false,
-      "eitr": 0,
       "type": "mead",
       "durationInMinutes": 0.17,
       "resources": {
@@ -377,7 +371,6 @@
       "starred": false,
       "hp": 35,
       "stamina": 35,
-      "eitr": 0,
       "type": "feast",
       "hpPerSecond": 3,
       "durationInMinutes": 50,
@@ -396,7 +389,6 @@
       "starred": false,
       "hp": 18,
       "stamina": 55,
-      "eitr": 0,
       "type": "yellow",
       "hpPerSecond": 2,
       "durationInMinutes": 25,
@@ -411,7 +403,6 @@
       "starred": false,
       "hp": 10,
       "stamina": 30,
-      "eitr": 0,
       "type": "yellow",
       "hpPerSecond": 1,
       "durationInMinutes": 10,
@@ -425,7 +416,6 @@
       "starred": false,
       "hp": 16,
       "stamina": 50,
-      "eitr": 0,
       "type": "yellow",
       "hpPerSecond": 1,
       "durationInMinutes": 20,
@@ -441,7 +431,6 @@
       "starred": false,
       "hp": 55,
       "stamina": 18,
-      "eitr": 0,
       "type": "red",
       "hpPerSecond": 3,
       "durationInMinutes": 25,
@@ -457,7 +446,6 @@
       "starred": false,
       "hp": 50,
       "stamina": 17,
-      "eitr": 0,
       "type": "red",
       "hpPerSecond": 3,
       "durationInMinutes": 20,
@@ -473,7 +461,6 @@
       "starred": false,
       "hp": 70,
       "stamina": 23,
-      "eitr": 0,
       "type": "red",
       "hpPerSecond": 3,
       "durationInMinutes": 25,
@@ -487,7 +474,6 @@
       "starred": false,
       "hp": 80,
       "stamina": 26,
-      "eitr": 0,
       "type": "red",
       "hpPerSecond": 4,
       "durationInMinutes": 30,
@@ -503,7 +489,6 @@
       "starred": false,
       "hp": 35,
       "stamina": 35,
-      "eitr": 0,
       "type": "feast",
       "hpPerSecond": 2,
       "durationInMinutes": 50,
@@ -517,7 +502,6 @@
       "name": "frost resistance",
       "tier": 3,
       "starred": false,
-      "eitr": 0,
       "type": "mead",
       "durationInMinutes": 10,
       "resources": {
@@ -531,7 +515,6 @@
       "name": "medium healing",
       "tier": 3,
       "starred": false,
-      "eitr": 0,
       "type": "mead",
       "durationInMinutes": 0.17,
       "resources": {
@@ -545,7 +528,6 @@
       "name": "berserkir mead",
       "tier": 3,
       "starred": false,
-      "eitr": 0,
       "type": "mead",
       "durationInMinutes": 0.33,
       "resources": {
@@ -558,7 +540,6 @@
       "name": "tonic of ratatosk",
       "tier": 3,
       "starred": false,
-      "eitr": 0,
       "type": "mead",
       "durationInMinutes": 10,
       "resources": {
@@ -571,7 +552,6 @@
       "name": "draught of vananidir",
       "tier": 3,
       "starred": false,
-      "eitr": 0,
       "type": "mead",
       "durationInMinutes": 5,
       "resources": {
@@ -584,7 +564,6 @@
       "name": "mead of troll endurance",
       "tier": 3,
       "starred": false,
-      "eitr": 0,
       "type": "mead",
       "durationInMinutes": 5,
       "resources": {
@@ -599,7 +578,6 @@
       "starred": false,
       "hp": 35,
       "stamina": 35,
-      "eitr": 0,
       "type": "feast",
       "hpPerSecond": 3,
       "durationInMinutes": 50,
@@ -618,7 +596,6 @@
       "starred": false,
       "hp": 45,
       "stamina": 45,
-      "eitr": 0,
       "type": "feast",
       "hpPerSecond": 3,
       "durationInMinutes": 50,
@@ -635,7 +612,6 @@
       "starred": false,
       "hp": 15,
       "stamina": 40,
-      "eitr": 0,
       "type": "yellow",
       "hpPerSecond": 1,
       "durationInMinutes": 15,
@@ -649,7 +625,6 @@
       "starred": false,
       "hp": 20,
       "stamina": 60,
-      "eitr": 0,
       "type": "yellow",
       "hpPerSecond": 1,
       "durationInMinutes": 20,
@@ -663,7 +638,6 @@
       "starred": false,
       "hp": 45,
       "stamina": 15,
-      "eitr": 0,
       "type": "red",
       "hpPerSecond": 3,
       "durationInMinutes": 20,
@@ -677,7 +651,6 @@
       "starred": false,
       "hp": 33,
       "stamina": 33,
-      "eitr": 0,
       "type": "white",
       "hpPerSecond": 3,
       "durationInMinutes": 30,
@@ -692,7 +665,6 @@
       "starred": false,
       "hp": 65,
       "stamina": 21,
-      "eitr": 0,
       "type": "red",
       "hpPerSecond": 3,
       "durationInMinutes": 25,
@@ -708,7 +680,6 @@
       "starred": false,
       "hp": 21,
       "stamina": 65,
-      "eitr": 0,
       "type": "yellow",
       "hpPerSecond": 1,
       "durationInMinutes": 25,
@@ -721,7 +692,6 @@
       "name": "brew of animal whispers",
       "tier": 4,
       "starred": false,
-      "eitr": 0,
       "type": "mead",
       "durationInMinutes": 10,
       "resources": {
@@ -736,7 +706,6 @@
       "starred": false,
       "hp": 45,
       "stamina": 45,
-      "eitr": 0,
       "type": "feast",
       "hpPerSecond": 3,
       "durationInMinutes": 50,
@@ -754,12 +723,11 @@
       "starred": false,
       "hp": 13,
       "stamina": 40,
-      "eitr": 0,
       "type": "yellow",
       "hpPerSecond": 1,
       "durationInMinutes": 15,
       "resources": {
-        "cloudberries ": 1
+        "cloudberries": 1
       }
     },
     "cooked lox meat": {
@@ -768,7 +736,6 @@
       "starred": false,
       "hp": 50,
       "stamina": 16,
-      "eitr": 0,
       "type": "red",
       "hpPerSecond": 4,
       "durationInMinutes": 20,
@@ -782,7 +749,6 @@
       "starred": false,
       "hp": 70,
       "stamina": 23,
-      "eitr": 0,
       "type": "red",
       "hpPerSecond": 4,
       "durationInMinutes": 25,
@@ -797,12 +763,11 @@
       "starred": false,
       "hp": 75,
       "stamina": 24,
-      "eitr": 0,
       "type": "red",
       "hpPerSecond": 4,
       "durationInMinutes": 30,
       "resources": {
-        "cloudberries ": 2,
+        "cloudberries": 2,
         "lox meat": 2,
         "barley": 4
       }
@@ -813,7 +778,6 @@
       "starred": false,
       "hp": 25,
       "stamina": 75,
-      "eitr": 0,
       "type": "yellow",
       "hpPerSecond": 2,
       "durationInMinutes": 30,
@@ -829,7 +793,6 @@
       "starred": false,
       "hp": 23,
       "stamina": 70,
-      "eitr": 0,
       "type": "yellow",
       "hpPerSecond": 2,
       "durationInMinutes": 25,
@@ -841,11 +804,10 @@
       "name": "barley wine",
       "tier": 5,
       "starred": false,
-      "eitr": 0,
       "type": "mead",
       "durationInMinutes": 10,
       "resources": {
-        "cloudberries ": 10,
+        "cloudberries": 10,
         "barley": 10
       }
     },
@@ -853,25 +815,23 @@
       "name": "medium stamina",
       "tier": 5,
       "starred": false,
-      "eitr": 0,
       "type": "mead",
       "durationInMinutes": 0.03,
       "resources": {
         "raspberries": 10,
         "yellow mushroom": 10,
-        "cloudberries ": 10
+        "cloudberries": 10
       }
     },
     "anti-sting concoction": {
       "name": "anti-sting concoction",
       "tier": 5,
       "starred": false,
-      "eitr": 0,
       "type": "mead",
       "durationInMinutes": 10,
       "resources": {
         "fragrant bundle": 0.16,
-        "cloudberries ": 1.66,
+        "cloudberries": 1.66,
         "grouper": 0.5
       }
     },
@@ -881,13 +841,12 @@
       "starred": false,
       "hp": 55,
       "stamina": 55,
-      "eitr": 0,
       "type": "feast",
       "hpPerSecond": 4,
       "durationInMinutes": 50,
       "resources": {
         "grasslands herbalist harvest": 0.1,
-        "cloudberries ": 0.9,
+        "cloudberries": 0.9,
         "lox meat": 0.4,
         "barley": 2.3
       }
@@ -898,7 +857,6 @@
       "starred": false,
       "hp": 35,
       "stamina": 12,
-      "eitr": 0,
       "type": "red",
       "hpPerSecond": 1,
       "durationInMinutes": 20,
@@ -912,7 +870,6 @@
       "starred": false,
       "hp": 60,
       "stamina": 20,
-      "eitr": 0,
       "type": "red",
       "hpPerSecond": 5,
       "durationInMinutes": 20,
@@ -931,7 +888,7 @@
       "hpPerSecond": 1,
       "durationInMinutes": 15,
       "resources": {
-        "magecap ": 1
+        "magecap": 1
       }
     },
     "jotun puffs": {
@@ -940,12 +897,11 @@
       "starred": false,
       "hp": 23,
       "stamina": 25,
-      "eitr": 0,
       "type": "white",
       "hpPerSecond": 1,
       "durationInMinutes": 15,
       "resources": {
-        "jotun puffs ": 1
+        "jotun puffs": 1
       }
     },
     "royal jelly": {
@@ -954,7 +910,6 @@
       "starred": false,
       "hp": 15,
       "stamina": 15,
-      "eitr": 0,
       "type": "white",
       "hpPerSecond": 1,
       "durationInMinutes": 15,
@@ -968,12 +923,11 @@
       "starred": false,
       "hp": 60,
       "stamina": 20,
-      "eitr": 0,
       "type": "red",
       "hpPerSecond": 5,
       "durationInMinutes": 20,
       "resources": {
-        "seeker meat ": 1
+        "seeker meat": 1
       }
     },
     "cooked hare meat": {
@@ -982,7 +936,6 @@
       "starred": false,
       "hp": 60,
       "stamina": 20,
-      "eitr": 0,
       "type": "red",
       "hpPerSecond": 5,
       "durationInMinutes": 20,
@@ -996,13 +949,12 @@
       "starred": false,
       "hp": 80,
       "stamina": 26,
-      "eitr": 0,
       "type": "red",
       "hpPerSecond": 5,
       "durationInMinutes": 30,
       "resources": {
         "lox meat": 1,
-        "seeker meat ": 1,
+        "seeker meat": 1,
         "hare meat": 1
       }
     },
@@ -1012,14 +964,13 @@
       "starred": false,
       "hp": 80,
       "stamina": 26,
-      "eitr": 0,
       "type": "red",
       "hpPerSecond": 5,
       "durationInMinutes": 30,
       "resources": {
         "honey": 3,
         "chicken meat": 1,
-        "jotun puffs ": 1
+        "jotun puffs": 1
       }
     },
     "misthare supreme": {
@@ -1028,13 +979,12 @@
       "starred": false,
       "hp": 85,
       "stamina": 28,
-      "eitr": 0,
       "type": "red",
       "hpPerSecond": 5,
       "durationInMinutes": 25,
       "resources": {
         "carrot": 2,
-        "jotun puffs ": 3,
+        "jotun puffs": 3,
         "hare meat": 1
       }
     },
@@ -1044,14 +994,13 @@
       "starred": false,
       "hp": 26,
       "stamina": 80,
-      "eitr": 0,
       "type": "yellow",
       "hpPerSecond": 3,
       "durationInMinutes": 25,
       "resources": {
         "onion": 1,
-        "cloudberries ": 1,
-        "jotun puffs ": 1
+        "cloudberries": 1,
+        "jotun puffs": 1
       }
     },
     "mushroom omelette": {
@@ -1060,13 +1009,12 @@
       "starred": false,
       "hp": 28,
       "stamina": 85,
-      "eitr": 0,
       "type": "yellow",
       "hpPerSecond": 3,
       "durationInMinutes": 25,
       "resources": {
         "egg": 3,
-        "jotun puffs ": 3
+        "jotun puffs": 3
       }
     },
     "fish and bread": {
@@ -1075,7 +1023,6 @@
       "starred": false,
       "hp": 30,
       "stamina": 90,
-      "eitr": 0,
       "type": "yellow",
       "hpPerSecond": 3,
       "durationInMinutes": 30,
@@ -1096,7 +1043,7 @@
       "durationInMinutes": 25,
       "resources": {
         "turnip": 2,
-        "magecap ": 3,
+        "magecap": 3,
         "blood clot": 1
       }
     },
@@ -1127,8 +1074,8 @@
       "hpPerSecond": 3,
       "durationInMinutes": 30,
       "resources": {
-        "magecap ": 1,
-        "seeker meat ": 1,
+        "magecap": 1,
+        "seeker meat": 1,
         "royal jelly": 1
       }
     },
@@ -1136,12 +1083,11 @@
       "name": "lingering stamina",
       "tier": 6,
       "starred": false,
-      "eitr": 0,
       "type": "mead",
       "durationInMinutes": 5,
       "resources": {
-        "cloudberries ": 10,
-        "jotun puffs ": 10,
+        "cloudberries": 10,
+        "jotun puffs": 10,
         "blood clot": 10
       }
     },
@@ -1149,7 +1095,6 @@
       "name": "major healing",
       "tier": 6,
       "starred": false,
-      "eitr": 0,
       "type": "mead",
       "durationInMinutes": 0.17,
       "resources": {
@@ -1162,13 +1107,12 @@
       "name": "minor eitr",
       "tier": 6,
       "starred": false,
-      "eitr": 0,
       "type": "mead",
       "durationInMinutes": 0.17,
       "resources": {
         "honey": 10,
-        "magecap ": 5,
-        "jotun puffs ": 2,
+        "magecap": 5,
+        "jotun puffs": 2,
         "sap": 5
       }
     },
@@ -1176,12 +1120,11 @@
       "name": "lightfoot mead",
       "tier": 6,
       "starred": false,
-      "eitr": 0,
       "type": "mead",
       "durationInMinutes": 10,
       "resources": {
         "feathers": 0.83,
-        "magecap ": 0.83,
+        "magecap": 0.83,
         "scale hide": 0.33
       }
     },
@@ -1192,15 +1135,15 @@
       "hp": 65,
       "stamina": 65,
       "eitr": 35,
-      "type": "feast",
+      "type": "blue",
       "hpPerSecond": 5,
       "durationInMinutes": 50,
       "resources": {
         "carrot": 0.2,
         "herbs of the hidden hills": 0.1,
         "barley": 0.3,
-        "jotun puffs ": 0.3,
-        "seeker meat ": 0.3,
+        "jotun puffs": 0.3,
+        "seeker meat": 0.3,
         "hare meat": 0.1,
         "sap": 0.4,
         "royal jelly": 0.2
@@ -1212,7 +1155,6 @@
       "starred": false,
       "hp": 30,
       "stamina": 30,
-      "eitr": 0,
       "type": "white",
       "hpPerSecond": 1,
       "durationInMinutes": 15,
@@ -1226,7 +1168,6 @@
       "starred": false,
       "hp": 15,
       "stamina": 15,
-      "eitr": 0,
       "type": "white",
       "hpPerSecond": 1,
       "durationInMinutes": 15,
@@ -1254,7 +1195,6 @@
       "starred": false,
       "hp": 70,
       "stamina": 24,
-      "eitr": 0,
       "type": "red",
       "hpPerSecond": 6,
       "durationInMinutes": 20,
@@ -1268,7 +1208,6 @@
       "starred": false,
       "hp": 70,
       "stamina": 24,
-      "eitr": 0,
       "type": "red",
       "hpPerSecond": 6,
       "durationInMinutes": 20,
@@ -1282,7 +1221,6 @@
       "starred": false,
       "hp": 90,
       "stamina": 30,
-      "eitr": 0,
       "type": "red",
       "hpPerSecond": 6,
       "durationInMinutes": 25,
@@ -1296,7 +1234,6 @@
       "starred": false,
       "hp": 95,
       "stamina": 32,
-      "eitr": 0,
       "type": "red",
       "hpPerSecond": 6,
       "durationInMinutes": 25,
@@ -1312,7 +1249,6 @@
       "starred": false,
       "hp": 100,
       "stamina": 34,
-      "eitr": 0,
       "type": "red",
       "hpPerSecond": 6,
       "durationInMinutes": 25,
@@ -1328,7 +1264,6 @@
       "starred": false,
       "hp": 105,
       "stamina": 35,
-      "eitr": 0,
       "type": "red",
       "hpPerSecond": 6,
       "durationInMinutes": 30,
@@ -1344,7 +1279,6 @@
       "starred": false,
       "hp": 30,
       "stamina": 90,
-      "eitr": 0,
       "type": "yellow",
       "hpPerSecond": 4,
       "durationInMinutes": 25,
@@ -1360,13 +1294,12 @@
       "starred": false,
       "hp": 32,
       "stamina": 95,
-      "eitr": 0,
       "type": "yellow",
       "hpPerSecond": 4,
       "durationInMinutes": 25,
       "resources": {
         "onion": 3,
-        "jotun puffs ": 3,
+        "jotun puffs": 3,
         "fiddlehead": 3
       }
     },
@@ -1376,7 +1309,6 @@
       "starred": false,
       "hp": 34,
       "stamina": 100,
-      "eitr": 0,
       "type": "yellow",
       "hpPerSecond": 4,
       "durationInMinutes": 30,
@@ -1413,7 +1345,7 @@
       "hpPerSecond": 4,
       "durationInMinutes": 25,
       "resources": {
-        "magecap ": 2,
+        "magecap": 2,
         "sap": 4,
         "smoke puff": 2,
         "vineberry cluster": 2
@@ -1430,7 +1362,7 @@
       "hpPerSecond": 4,
       "durationInMinutes": 30,
       "resources": {
-        "magecap ": 2,
+        "magecap": 2,
         "sap": 3,
         "fiddlehead": 2,
         "smoke puff": 2
@@ -1449,7 +1381,7 @@
       "resources": {
         "fiery spice powder": 0.1,
         "onion": 0.6,
-        "jotun puffs ": 0.6,
+        "jotun puffs": 0.6,
         "fiddlehead": 0.6,
         "vineberry cluster": 0.5,
         "asksvin tail": 0.3
@@ -1477,7 +1409,6 @@
       "starred": false,
       "hp": 110,
       "stamina": 37,
-      "eitr": 0,
       "type": "red",
       "hpPerSecond": 7,
       "durationInMinutes": 30,
@@ -1510,7 +1441,6 @@
       "starred": false,
       "hp": 39,
       "stamina": 115,
-      "eitr": 0,
       "type": "yellow",
       "hpPerSecond": 5,
       "durationInMinutes": 30,
@@ -1527,7 +1457,6 @@
       "starred": false,
       "hp": 110,
       "stamina": 37,
-      "eitr": 0,
       "type": "red",
       "hpPerSecond": 7,
       "durationInMinutes": 30,
@@ -1559,7 +1488,6 @@
       "starred": false,
       "hp": 105,
       "stamina": 35,
-      "eitr": 0,
       "type": "red",
       "hpPerSecond": 7,
       "durationInMinutes": 25,
