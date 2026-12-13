@@ -74,6 +74,10 @@
 	background-image: url("images/bread.png");
 }
 
+.tabulator-col[tabulator-field="brew of animal whispers"] .tabulator-col-title::before {
+	background-image: url("images/brew of animal whispers.png");
+}
+
 .tabulator-col[tabulator-field="carrot soup"] .tabulator-col-title::before {
 	background-image: url("images/carrot soup.png");
 }
@@ -262,6 +266,10 @@
 	background-image: url("images/honey.png");
 }
 
+.tabulator-col[tabulator-field="ice"] .tabulator-col-title::before {
+	background-image: url("images/ice.png");
+}
+
 .tabulator-col[tabulator-field="jotun puffs"] .tabulator-col-title::before {
 	background-image: url("images/jotun puffs.png");
 }
@@ -276,6 +284,10 @@
 
 .tabulator-col[tabulator-field="lingering stamina"] .tabulator-col-title::before {
 	background-image: url("images/lingering stamina.png");
+}
+
+.tabulator-col[tabulator-field="lingonberries"] .tabulator-col-title::before {
+	background-image: url("images/lingonberries.png");
 }
 
 .tabulator-col[tabulator-field="love potion"] .tabulator-col-title::before {
@@ -346,6 +358,10 @@
 	background-image: url("images/misthare supreme.png");
 }
 
+.tabulator-col[tabulator-field="moose meat"] .tabulator-col-title::before {
+	background-image: url("images/moose meat.png");
+}
+
 .tabulator-col[tabulator-field="mountain peak pepper"] .tabulator-col-title::before {
 	background-image: url("images/mountain peak pepper.png");
 }
@@ -370,6 +386,18 @@
 	background-image: url("images/neck tail.png");
 }
 
+.tabulator-col[tabulator-field="oat flour"] .tabulator-col-title::before {
+	background-image: url("images/oat flour.png");
+}
+
+.tabulator-col[tabulator-field="oat milk"] .tabulator-col-title::before {
+	background-image: url("images/oat milk.png");
+}
+
+.tabulator-col[tabulator-field="oatmeal"] .tabulator-col-title::before {
+	background-image: url("images/oatmeal.png");
+}
+
 .tabulator-col[tabulator-field="oats"] .tabulator-col-title::before {
 	background-image: url("images/oats.png");
 }
@@ -384,6 +412,10 @@
 
 .tabulator-col[tabulator-field="ooze"] .tabulator-col-title::before {
 	background-image: url("images/ooze.png");
+}
+
+.tabulator-col[tabulator-field="oven pancake"] .tabulator-col-title::before {
+	background-image: url("images/oven pancake.png");
 }
 
 .tabulator-col[tabulator-field="pancakes"] .tabulator-col-title::before {
@@ -464,6 +496,10 @@
 
 .tabulator-col[tabulator-field="seafarer's herbs"] .tabulator-col-title::before {
 	background-image: url("images/seafarer's herbs.png");
+}
+
+.tabulator-col[tabulator-field="seal blubber"] .tabulator-col-title::before {
+	background-image: url("images/seal blubber.png");
 }
 
 .tabulator-col[tabulator-field="seal meat soup"] .tabulator-col-title::before {
