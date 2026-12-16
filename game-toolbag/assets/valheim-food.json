@@ -583,6 +583,7 @@
       "stations": "fermenter & mead ketill",
       "starred": false,
       "type": "mead",
+      "hpPerSecond": 7.5,
       "durationInMinutes": 0.17,
       "resources": {
         "raspberries": 10,
@@ -1191,6 +1192,7 @@
       "stations": "fermenter & mead ketill",
       "starred": false,
       "type": "mead",
+      "hpPerSecond": 12.5,
       "durationInMinutes": 0.17,
       "resources": {
         "honey": 10,
