@@ -108,7 +108,6 @@
       "hpPerSecond": 1,
       "durationInMinutes": 10,
       "resources": {
-        "score": 2.7,
         "raspberries": 1
       }
     },
@@ -123,7 +122,6 @@
       "hpPerSecond": 1,
       "durationInMinutes": 15,
       "resources": {
-        "score": 6.45,
         "honey": 1
       }
     },
@@ -138,7 +136,6 @@
       "hpPerSecond": 2,
       "durationInMinutes": 20,
       "resources": {
-        "score": 6.6,
         "neck tail": 1
       }
     },
@@ -153,7 +150,6 @@
       "hpPerSecond": 2,
       "durationInMinutes": 20,
       "resources": {
-        "score": 8,
         "boar meat": 1
       }
     },
@@ -168,7 +164,6 @@
       "hpPerSecond": 2,
       "durationInMinutes": 20,
       "resources": {
-        "score": 9.4,
         "deer meat": 1
       }
     },
@@ -183,7 +178,6 @@
       "hpPerSecond": 1,
       "durationInMinutes": 15,
       "resources": {
-        "score": 4.5,
         "mushroom": 1
       }
     },
@@ -198,7 +192,6 @@
       "hpPerSecond": 1,
       "durationInMinutes": 10,
       "resources": {
-        "score": 4,
         "yellow mushroom": 1
       }
     },
@@ -213,7 +206,6 @@
       "hpPerSecond": 1,
       "durationInMinutes": 10,
       "resources": {
-        "score": 3.3,
         "blueberries": 1
       }
     },
@@ -228,7 +220,6 @@
       "hpPerSecond": 1,
       "durationInMinutes": 15,
       "resources": {
-        "score": 6.3,
         "carrot": 1
       }
     },
@@ -243,7 +234,6 @@
       "hpPerSecond": 2,
       "durationInMinutes": 30,
       "resources": {
-        "score": 13.8,
         "honey": 0.5,
         "boar meat": 0.5
       }
@@ -259,7 +249,6 @@
       "hpPerSecond": 2,
       "durationInMinutes": 25,
       "resources": {
-        "score": 15,
         "mushroom": 1,
         "carrot": 3
       }
@@ -275,7 +264,6 @@
       "hpPerSecond": 2,
       "durationInMinutes": 20,
       "resources": {
-        "score": 10.8,
         "raspberries": 2,
         "blueberries": 1.5
       }
@@ -291,7 +279,6 @@
       "hpPerSecond": 3,
       "durationInMinutes": 25,
       "resources": {
-        "score": 15,
         "deer meat": 1,
         "blueberries": 1,
         "carrot": 1
@@ -308,7 +295,6 @@
       "hpPerSecond": 3,
       "durationInMinutes": 25,
       "resources": {
-        "score": 13.25,
         "neck tail": 1,
         "boar meat": 1,
         "carrot": 1
@@ -325,7 +311,6 @@
       "hpPerSecond": 2,
       "durationInMinutes": 20,
       "resources": {
-        "score": 14,
         "bear meat": 1
       }
     },
@@ -338,7 +323,6 @@
       "hpPerSecond": 5,
       "durationInMinutes": 0.17,
       "resources": {
-        "score": 0,
         "raspberries": 10,
         "honey": 10,
         "dandelion": 1,
@@ -353,7 +337,6 @@
       "type": "mead",
       "durationInMinutes": 0.03,
       "resources": {
-        "score": 0,
         "raspberries": 10,
         "honey": 10,
         "yellow mushroom": 10
@@ -367,7 +350,6 @@
       "type": "mead",
       "durationInMinutes": 10,
       "resources": {
-        "score": 0,
         "honey": 10,
         "neck tail": 1,
         "coal": 10,
@@ -382,7 +364,6 @@
       "type": "mead",
       "durationInMinutes": 0.17,
       "resources": {
-        "score": 0,
         "raspberries": 10,
         "honey": 10,
         "blueberries": 5
@@ -399,7 +380,6 @@
       "hpPerSecond": 3,
       "durationInMinutes": 30,
       "resources": {
-        "score": 15.9,
         "bear meat": 1,
         "blueberries": 1,
         "carrot": 2
@@ -416,7 +396,6 @@
       "hpPerSecond": 2,
       "durationInMinutes": 20,
       "resources": {
-        "score": 12,
         "fish": 1
       }
     },
@@ -431,7 +410,6 @@
       "hpPerSecond": 3,
       "durationInMinutes": 50,
       "resources": {
-        "score": 35,
         "raspberries": 0.8,
         "deer meat": 0.3,
         "blueberries": 0.9,
@@ -451,7 +429,6 @@
       "hpPerSecond": 2,
       "durationInMinutes": 25,
       "resources": {
-        "score": 18.25,
         "boar meat": 1,
         "turnip": 1
       }
@@ -467,7 +444,6 @@
       "hpPerSecond": 1,
       "durationInMinutes": 20,
       "resources": {
-        "score": 13.2,
         "raspberries": 2,
         "blueberries": 2,
         "ooze": 1
@@ -484,7 +460,6 @@
       "hpPerSecond": 3,
       "durationInMinutes": 25,
       "resources": {
-        "score": 18.25,
         "boar meat": 0.25,
         "thistle": 0.25,
         "entrails": 1
@@ -501,7 +476,6 @@
       "hpPerSecond": 3,
       "durationInMinutes": 20,
       "resources": {
-        "score": 13.4,
         "honey": 1,
         "turnip": 1,
         "bloodbag": 1
@@ -518,7 +492,6 @@
       "hpPerSecond": 3,
       "durationInMinutes": 25,
       "resources": {
-        "score": 23.25,
         "serpent meat": 1
       }
     },
@@ -533,7 +506,6 @@
       "hpPerSecond": 4,
       "durationInMinutes": 30,
       "resources": {
-        "score": 31.8,
         "honey": 2,
         "mushroom": 1,
         "serpent meat": 1
@@ -550,7 +522,6 @@
       "hpPerSecond": 2,
       "durationInMinutes": 50,
       "resources": {
-        "score": 35,
         "deer meat": 0.7,
         "dandelion": 0.4,
         "woodland herb blend": 0.1
@@ -567,7 +538,6 @@
       "hpPerSecond": 3,
       "durationInMinutes": 50,
       "resources": {
-        "score": 35,
         "boar meat": 0.4,
         "thistle": 0.2,
         "turnip": 0.6,
@@ -587,7 +557,6 @@
       "hpPerSecond": 3,
       "durationInMinutes": 50,
       "resources": {
-        "score": 45,
         "fish": 0.5,
         "thistle": 0.4,
         "serpent meat": 0.2,
@@ -602,7 +571,6 @@
       "type": "mead",
       "durationInMinutes": 10,
       "resources": {
-        "score": 0,
         "honey": 10,
         "greydwarf eye": 1,
         "thistle": 5,
@@ -618,7 +586,6 @@
       "hpPerSecond": 7.5,
       "durationInMinutes": 0.17,
       "resources": {
-        "score": 0,
         "raspberries": 10,
         "honey": 10,
         "dandelion": 1,
@@ -633,7 +600,6 @@
       "type": "mead",
       "durationInMinutes": 0.333,
       "resources": {
-        "score": 0,
         "mushroom": 10,
         "yellow mushroom": 10,
         "toadstool": 1
@@ -647,7 +613,6 @@
       "type": "mead",
       "durationInMinutes": 10,
       "resources": {
-        "score": 0,
         "honey": 1.66,
         "blueberries": 1.66,
         "cured squirrel hamstring": 0.16
@@ -661,7 +626,6 @@
       "type": "mead",
       "durationInMinutes": 5,
       "resources": {
-        "score": 0,
         "dandelion": 1.66,
         "perch": 0.33,
         "fresh seaweed": 0.16
@@ -675,7 +639,6 @@
       "type": "mead",
       "durationInMinutes": 5,
       "resources": {
-        "score": 0,
         "honey": 1.66,
         "trollfish": 0.33,
         "powdered dragon eggshells": 0.16
@@ -692,7 +655,6 @@
       "hpPerSecond": 1,
       "durationInMinutes": 15,
       "resources": {
-        "score": 8.25,
         "onion": 1
       }
     },
@@ -707,7 +669,6 @@
       "hpPerSecond": 1,
       "durationInMinutes": 20,
       "resources": {
-        "score": 16,
         "onion": 3
       }
     },
@@ -722,7 +683,6 @@
       "hpPerSecond": 3,
       "durationInMinutes": 20,
       "resources": {
-        "score": 12,
         "wolf meat": 1
       }
     },
@@ -737,7 +697,6 @@
       "hpPerSecond": 3,
       "durationInMinutes": 30,
       "resources": {
-        "score": 19.8,
         "honey": 0.5,
         "wolf meat": 0.5
       }
@@ -753,7 +712,6 @@
       "hpPerSecond": 3,
       "durationInMinutes": 25,
       "resources": {
-        "score": 21.5,
         "mushroom": 2,
         "onion": 1,
         "wolf meat": 1
@@ -770,7 +728,6 @@
       "hpPerSecond": 1,
       "durationInMinutes": 25,
       "resources": {
-        "score": 21.5,
         "greydwarf eye": 3,
         "freeze gland": 1
       }
@@ -786,7 +743,6 @@
       "hpPerSecond": 3,
       "durationInMinutes": 50,
       "resources": {
-        "score": 45,
         "mushroom": 0.4,
         "carrot": 0.4,
         "mountain peak pepper": 0.1,
@@ -802,7 +758,6 @@
       "type": "mead",
       "durationInMinutes": 10,
       "resources": {
-        "score": 0,
         "carrot": 1.66,
         "pungent pebbles": 0.16,
         "onion": 0.83
@@ -819,7 +774,6 @@
       "hpPerSecond": 1,
       "durationInMinutes": 15,
       "resources": {
-        "score": 7.95,
         "cloudberries": 1
       }
     },
@@ -834,7 +788,6 @@
       "hpPerSecond": 4,
       "durationInMinutes": 20,
       "resources": {
-        "score": 13.2,
         "lox meat": 1
       }
     },
@@ -849,7 +802,6 @@
       "hpPerSecond": 4,
       "durationInMinutes": 25,
       "resources": {
-        "score": 23.25,
         "fish": 2,
         "barley": 4
       }
@@ -865,7 +817,6 @@
       "hpPerSecond": 4,
       "durationInMinutes": 30,
       "resources": {
-        "score": 29.7,
         "cloudberries": 2,
         "lox meat": 2,
         "barley": 4
@@ -882,7 +833,6 @@
       "hpPerSecond": 2,
       "durationInMinutes": 30,
       "resources": {
-        "score": 30,
         "thistle": 2,
         "bloodbag": 2,
         "barley": 4
@@ -891,7 +841,7 @@
     "bread": {
       "name": "bread",
       "tier": 5,
-      "stations": "windmilll & food preparation table & stone oven",
+      "stations": "windmill & food preparation table & stone oven",
       "starred": true,
       "hp": 23,
       "stamina": 70,
@@ -899,7 +849,6 @@
       "hpPerSecond": 2,
       "durationInMinutes": 25,
       "resources": {
-        "score": 23.25,
         "barley": 5
       }
     },
@@ -914,7 +863,6 @@
       "hpPerSecond": 4,
       "durationInMinutes": 50,
       "resources": {
-        "score": 55,
         "grasslands herbalist harvest": 0.1,
         "cloudberries": 0.9,
         "lox meat": 0.4,
@@ -929,7 +877,6 @@
       "type": "mead",
       "durationInMinutes": 10,
       "resources": {
-        "score": 0,
         "cloudberries": 10,
         "barley": 10
       }
@@ -942,7 +889,6 @@
       "type": "mead",
       "durationInMinutes": 0.03,
       "resources": {
-        "score": 0,
         "raspberries": 10,
         "yellow mushroom": 10,
         "cloudberries": 10
@@ -956,7 +902,6 @@
       "type": "mead",
       "durationInMinutes": 10,
       "resources": {
-        "score": 0,
         "fragrant bundle": 0.16,
         "cloudberries": 1.66,
         "grouper": 0.5
@@ -973,7 +918,6 @@
       "hpPerSecond": 1,
       "durationInMinutes": 20,
       "resources": {
-        "score": 9.4,
         "egg": 1
       }
     },
@@ -988,7 +932,6 @@
       "hpPerSecond": 5,
       "durationInMinutes": 20,
       "resources": {
-        "score": 16,
         "chicken meat": 1
       }
     },
@@ -1004,7 +947,6 @@
       "hpPerSecond": 1,
       "durationInMinutes": 15,
       "resources": {
-        "score": 11.25,
         "magecap": 1
       }
     },
@@ -1019,7 +961,6 @@
       "hpPerSecond": 1,
       "durationInMinutes": 15,
       "resources": {
-        "score": 7.2,
         "jotun puffs": 1
       }
     },
@@ -1034,7 +975,6 @@
       "hpPerSecond": 1,
       "durationInMinutes": 15,
       "resources": {
-        "score": 4.5,
         "royal jelly": 1
       }
     },
@@ -1049,7 +989,6 @@
       "hpPerSecond": 5,
       "durationInMinutes": 20,
       "resources": {
-        "score": 16,
         "seeker meat": 1
       }
     },
@@ -1064,7 +1003,6 @@
       "hpPerSecond": 5,
       "durationInMinutes": 20,
       "resources": {
-        "score": 16,
         "hare meat": 1
       }
     },
@@ -1079,7 +1017,6 @@
       "hpPerSecond": 5,
       "durationInMinutes": 30,
       "resources": {
-        "score": 31.8,
         "lox meat": 1,
         "seeker meat": 1,
         "hare meat": 1
@@ -1096,7 +1033,6 @@
       "hpPerSecond": 5,
       "durationInMinutes": 30,
       "resources": {
-        "score": 31.8,
         "honey": 3,
         "chicken meat": 1,
         "jotun puffs": 1
@@ -1113,7 +1049,6 @@
       "hpPerSecond": 5,
       "durationInMinutes": 25,
       "resources": {
-        "score": 28.25,
         "carrot": 2,
         "jotun puffs": 3,
         "hare meat": 1
@@ -1130,7 +1065,6 @@
       "hpPerSecond": 3,
       "durationInMinutes": 25,
       "resources": {
-        "score": 26.5,
         "onion": 1,
         "cloudberries": 1,
         "jotun puffs": 1
@@ -1147,7 +1081,6 @@
       "hpPerSecond": 3,
       "durationInMinutes": 25,
       "resources": {
-        "score": 28.25,
         "egg": 3,
         "jotun puffs": 3
       }
@@ -1163,7 +1096,6 @@
       "hpPerSecond": 3,
       "durationInMinutes": 30,
       "resources": {
-        "score": 36,
         "barley": 10,
         "anglerfish": 1
       }
@@ -1180,7 +1112,6 @@
       "hpPerSecond": 3,
       "durationInMinutes": 25,
       "resources": {
-        "score": 28,
         "turnip": 2,
         "magecap": 3,
         "blood clot": 1
@@ -1198,7 +1129,6 @@
       "hpPerSecond": 3,
       "durationInMinutes": 25,
       "resources": {
-        "score": 30,
         "barley": 3,
         "sap": 4,
         "royal jelly": 2
@@ -1216,7 +1146,6 @@
       "hpPerSecond": 3,
       "durationInMinutes": 30,
       "resources": {
-        "score": 38.1,
         "magecap": 1,
         "seeker meat": 1,
         "royal jelly": 1
@@ -1234,7 +1163,6 @@
       "hpPerSecond": 5,
       "durationInMinutes": 50,
       "resources": {
-        "score": 82.5,
         "carrot": 0.2,
         "herbs of the hidden hills": 0.1,
         "barley": 0.3,
@@ -1253,7 +1181,6 @@
       "type": "mead",
       "durationInMinutes": 5,
       "resources": {
-        "score": 0,
         "cloudberries": 10,
         "jotun puffs": 10,
         "blood clot": 10
@@ -1268,7 +1195,6 @@
       "hpPerSecond": 12.5,
       "durationInMinutes": 0.17,
       "resources": {
-        "score": 0,
         "honey": 10,
         "blood clot": 4,
         "royal jelly": 5
@@ -1282,7 +1208,6 @@
       "type": "mead",
       "durationInMinutes": 0.17,
       "resources": {
-        "score": 0,
         "honey": 10,
         "magecap": 5,
         "jotun puffs": 2,
@@ -1297,7 +1222,6 @@
       "type": "mead",
       "durationInMinutes": 10,
       "resources": {
-        "score": 0,
         "feathers": 0.83,
         "magecap": 0.83,
         "scale hide": 0.33
@@ -1314,7 +1238,6 @@
       "hpPerSecond": 1,
       "durationInMinutes": 15,
       "resources": {
-        "score": 9,
         "fiddlehead": 1
       }
     },
@@ -1329,7 +1252,6 @@
       "hpPerSecond": 1,
       "durationInMinutes": 15,
       "resources": {
-        "score": 4.5,
         "smoke puff": 1
       }
     },
@@ -1345,7 +1267,6 @@
       "hpPerSecond": 1,
       "durationInMinutes": 15,
       "resources": {
-        "score": 13.5,
         "vineberry cluster": 1
       }
     },
@@ -1360,7 +1281,6 @@
       "hpPerSecond": 6,
       "durationInMinutes": 20,
       "resources": {
-        "score": 18.8,
         "asksvin tail": 1
       }
     },
@@ -1375,7 +1295,6 @@
       "hpPerSecond": 6,
       "durationInMinutes": 20,
       "resources": {
-        "score": 18.8,
         "volture meat": 1
       }
     },
@@ -1390,7 +1309,6 @@
       "hpPerSecond": 6,
       "durationInMinutes": 25,
       "resources": {
-        "score": 30,
         "bonemaw meat": 1
       }
     },
@@ -1405,7 +1323,6 @@
       "hpPerSecond": 6,
       "durationInMinutes": 25,
       "resources": {
-        "score": 31.75,
         "smoke puff": 1,
         "vineberry cluster": 2,
         "asksvin tail": 1
@@ -1422,7 +1339,6 @@
       "hpPerSecond": 6,
       "durationInMinutes": 25,
       "resources": {
-        "score": 33.5,
         "fiddlehead": 1,
         "volture meat": 1,
         "asksvin tail": 1
@@ -1439,7 +1355,6 @@
       "hpPerSecond": 6,
       "durationInMinutes": 30,
       "resources": {
-        "score": 42,
         "barley": 4,
         "vineberry cluster": 2,
         "asksvin tail": 2
@@ -1456,7 +1371,6 @@
       "hpPerSecond": 4,
       "durationInMinutes": 25,
       "resources": {
-        "score": 30,
         "honey": 1,
         "fiddlehead": 1,
         "vineberry cluster": 3
@@ -1473,7 +1387,6 @@
       "hpPerSecond": 4,
       "durationInMinutes": 25,
       "resources": {
-        "score": 31.75,
         "onion": 3,
         "jotun puffs": 3,
         "fiddlehead": 3
@@ -1490,7 +1403,6 @@
       "hpPerSecond": 4,
       "durationInMinutes": 30,
       "resources": {
-        "score": 40.2,
         "barley": 4,
         "vineberry cluster": 2,
         "volture egg": 1
@@ -1508,7 +1420,6 @@
       "hpPerSecond": 4,
       "durationInMinutes": 25,
       "resources": {
-        "score": 31.75,
         "sap": 3,
         "fiddlehead": 2,
         "vineberry cluster": 2
@@ -1526,7 +1437,6 @@
       "hpPerSecond": 4,
       "durationInMinutes": 25,
       "resources": {
-        "score": 33.75,
         "magecap": 2,
         "sap": 4,
         "smoke puff": 2,
@@ -1545,7 +1455,6 @@
       "hpPerSecond": 4,
       "durationInMinutes": 30,
       "resources": {
-        "score": 42.9,
         "magecap": 2,
         "sap": 3,
         "fiddlehead": 2,
@@ -1564,7 +1473,6 @@
       "hpPerSecond": 6,
       "durationInMinutes": 50,
       "resources": {
-        "score": 94,
         "fiery spice powder": 0.1,
         "onion": 0.6,
         "jotun puffs": 0.6,
@@ -1581,7 +1489,6 @@
       "type": "mead",
       "durationInMinutes": 5,
       "resources": {
-        "score": 0,
         "magecap": 10,
         "sap": 10,
         "vineberry cluster": 10
@@ -1595,7 +1502,6 @@
       "type": "mead",
       "durationInMinutes": 5,
       "resources": {
-        "score": 0,
         "sap": 10,
         "smoke puff": 10,
         "vineberry cluster": 10
@@ -1613,7 +1519,6 @@
       "hpPerSecond": 5,
       "durationInMinutes": 25,
       "resources": {
-        "score": 39.5,
         "moose meat": 1,
         "lingonberries": 2,
         "poteitr": 2
@@ -1630,7 +1535,6 @@
       "hpPerSecond": 7,
       "durationInMinutes": 30,
       "resources": {
-        "score": 44.1,
         "moose meat": 1,
         "lingonberries": 2,
         "kale": 2,
@@ -1649,7 +1553,6 @@
       "hpPerSecond": 5,
       "durationInMinutes": 30,
       "resources": {
-        "score": 71.7,
         "lingonberries": 2,
         "oats": 2,
         "oat milk": 1
@@ -1666,7 +1569,6 @@
       "hpPerSecond": 5,
       "durationInMinutes": 30,
       "resources": {
-        "score": 46.2,
         "blueberries": 2,
         "egg": 2,
         "oat flour": 2,
@@ -1684,7 +1586,6 @@
       "hpPerSecond": 7,
       "durationInMinutes": 30,
       "resources": {
-        "score": 44.1,
         "kale": 2,
         "seal blubber": 2,
         "ice": 2
@@ -1702,7 +1603,6 @@
       "hpPerSecond": 5,
       "durationInMinutes": 25,
       "resources": {
-        "score": 35.25,
         "fish": 1,
         "poteitr": 1,
         "kale": 1
@@ -1719,7 +1619,6 @@
       "hpPerSecond": 7,
       "durationInMinutes": 25,
       "resources": {
-        "score": 35,
         "moose meat": 1,
         "kale": 2
       }
@@ -1736,7 +1635,6 @@
       "hpPerSecond": 5,
       "durationInMinutes": 25,
       "resources": {
-        "score": 37.75,
         "poteitr": 1,
         "kale": 2,
         "oat flour": 2,
@@ -1755,7 +1653,6 @@
       "hpPerSecond": 5,
       "durationInMinutes": 30,
       "resources": {
-        "score": 48,
         "moose meat": 1,
         "lingonberries": 2,
         "poteitr": 2,
