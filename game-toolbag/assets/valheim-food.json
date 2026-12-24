@@ -410,9 +410,9 @@
       "hpPerSecond": 3,
       "durationInMinutes": 50,
       "resources": {
-        "raspberries": 3.2,
+        "raspberries": 0.8,
         "deer meat": 0.3,
-        "blueberries": 2.7,
+        "blueberries": 0.9,
         "carrot": 0.3,
         "thistle": 0.5,
         "woodland herb blend": 0.1
@@ -522,8 +522,7 @@
       "hpPerSecond": 2,
       "durationInMinutes": 50,
       "resources": {
-        "boar meat": 0.5,
-        "deer meat": 0.2,
+        "deer meat": 0.7,
         "dandelion": 0.4,
         "woodland herb blend": 0.1
       }
@@ -539,10 +538,10 @@
       "hpPerSecond": 3,
       "durationInMinutes": 50,
       "resources": {
-        "boar meat": 1,
-        "thistle": 0.8,
+        "boar meat": 0.4,
+        "thistle": 0.2,
         "turnip": 0.6,
-        "entrails": 3.2,
+        "entrails": 0.8,
         "bloodbag": 0.4,
         "woodland herb blend": 0.1
       }
@@ -747,7 +746,7 @@
         "mushroom": 0.4,
         "carrot": 0.4,
         "mountain peak pepper": 0.1,
-        "onion": 1.1,
+        "onion": 1.4,
         "wolf meat": 0.2
       }
     },
@@ -867,7 +866,7 @@
         "grasslands herbalist harvest": 0.1,
         "cloudberries": 0.9,
         "lox meat": 0.4,
-        "barley": 3.8
+        "barley": 2.3
       }
     },
     "barley wine": {
