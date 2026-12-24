@@ -44,10 +44,6 @@
       "powdered dragon eggshells",
       "pungent pebbles",
       "fragrant bundle",
-      "fiery spice powder",
-      "herbs of the hidden hills",
-      "grasslands herbalist harvest",
-      "mountain peak pepper",
       "seafarer's herbs",
       "woodland herb blend"
     ],
@@ -57,12 +53,14 @@
       "freeze gland"
     ],
     [
+      "mountain peak pepper",
       "cloudberries",
       "lox meat",
       "barley",
       "grouper"
     ],
     [
+      "grasslands herbalist harvest",
       "egg",
       "chicken meat",
       "magecap",
@@ -76,7 +74,7 @@
       "scale hide"
     ],
     [
-      "fiddlehead",
+      "herbs of the hidden hills\fiddlehead",
       "smoke puff",
       "vineberry cluster",
       "volture egg",
@@ -93,7 +91,8 @@
       "oat flour",
       "oat milk",
       "seal blubber",
-      "ice"
+      "ice",
+      "fiery spice powder"
     ]
   ],
   "food": {
@@ -410,9 +409,9 @@
       "hpPerSecond": 3,
       "durationInMinutes": 50,
       "resources": {
-        "raspberries": 0.8,
+        "raspberries": 3.2,
         "deer meat": 0.3,
-        "blueberries": 0.9,
+        "blueberries": 2.7,
         "carrot": 0.3,
         "thistle": 0.5,
         "woodland herb blend": 0.1
@@ -522,7 +521,8 @@
       "hpPerSecond": 2,
       "durationInMinutes": 50,
       "resources": {
-        "deer meat": 0.7,
+        "boar meat": 0.5,
+        "deer meat": 0.2,
         "dandelion": 0.4,
         "woodland herb blend": 0.1
       }
@@ -538,10 +538,10 @@
       "hpPerSecond": 3,
       "durationInMinutes": 50,
       "resources": {
-        "boar meat": 0.4,
-        "thistle": 0.2,
+        "boar meat": 1,
+        "thistle": 0.8,
         "turnip": 0.6,
-        "entrails": 0.8,
+        "entrails": 3.2,
         "bloodbag": 0.4,
         "woodland herb blend": 0.1
       }
@@ -745,9 +745,9 @@
       "resources": {
         "mushroom": 0.4,
         "carrot": 0.4,
-        "mountain peak pepper": 0.1,
-        "onion": 1.4,
-        "wolf meat": 0.2
+        "onion": 1.1,
+        "wolf meat": 0.2,
+        "mountain peak pepper": 0.1
       }
     },
     "brew of animal whispers": {
@@ -863,10 +863,10 @@
       "hpPerSecond": 4,
       "durationInMinutes": 50,
       "resources": {
-        "grasslands herbalist harvest": 0.1,
         "cloudberries": 0.9,
         "lox meat": 0.4,
-        "barley": 2.3
+        "barley": 3.8,
+        "grasslands herbalist harvest": 0.1
       }
     },
     "barley wine": {
@@ -1164,13 +1164,13 @@
       "durationInMinutes": 50,
       "resources": {
         "carrot": 0.2,
-        "herbs of the hidden hills": 0.1,
         "barley": 0.3,
         "jotun puffs": 0.3,
         "seeker meat": 0.3,
         "hare meat": 0.1,
         "sap": 0.4,
-        "royal jelly": 0.2
+        "royal jelly": 0.2,
+        "herbs of the hidden hills": 0.1
       }
     },
     "lingering stamina": {
@@ -1473,12 +1473,12 @@
       "hpPerSecond": 6,
       "durationInMinutes": 50,
       "resources": {
-        "fiery spice powder": 0.1,
         "onion": 0.6,
         "jotun puffs": 0.6,
         "fiddlehead": 0.6,
         "vineberry cluster": 0.5,
-        "asksvin tail": 0.3
+        "asksvin tail": 0.3,
+        "fiery spice powder": 0.1
       }
     },
     "lingering eitr": {
