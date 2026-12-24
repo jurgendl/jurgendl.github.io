@@ -74,7 +74,8 @@
       "scale hide"
     ],
     [
-      "herbs of the hidden hills\fiddlehead",
+      "herbs of the hidden hills",
+      "fiddlehead",
       "smoke puff",
       "vineberry cluster",
       "volture egg",
@@ -734,7 +735,7 @@
     },
     "hearty mountain logger's stew": {
       "name": "hearty mountain logger's stew",
-      "tier": 4,
+      "tier": 5,
       "stations": "cauldron lvl 2 & food preparation table & serving tray",
       "starred": false,
       "hp": 45,
@@ -854,7 +855,7 @@
     },
     "plains pie picnic": {
       "name": "plains pie picnic",
-      "tier": 5,
+      "tier": 6,
       "stations": "food preparation table & serving tray",
       "starred": false,
       "hp": 55,
@@ -1153,7 +1154,7 @@
     },
     "mushrooms galore à la mistlands": {
       "name": "mushrooms galore à la mistlands",
-      "tier": 6,
+      "tier": 7,
       "stations": "food preparation table & serving tray",
       "starred": false,
       "hp": 65,
@@ -1463,7 +1464,7 @@
     },
     "ashlands gourmet bowl": {
       "name": "ashlands gourmet bowl",
-      "tier": 7,
+      "tier": 8,
       "stations": "food preparation table & serving tray",
       "starred": false,
       "hp": 75,
